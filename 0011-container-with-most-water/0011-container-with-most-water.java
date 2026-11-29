@@ -1,8 +1,9 @@
 class Solution {
     public int maxArea(int[] height) {
-             if (height == null || height.length == 0) {
+             if (height == null || height.length == 0) {  // null condn
             return 0;
         }
+
         int result = 0;
         int left = 0;
         int right = height.length - 1;
