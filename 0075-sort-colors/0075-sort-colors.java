@@ -7,7 +7,7 @@ class Solution {
             if(n == 0)
             zero++; // count to find the index of zero
             else if(n == 1)
-            one++;
+            one++; //
             else
             two++;
         }
