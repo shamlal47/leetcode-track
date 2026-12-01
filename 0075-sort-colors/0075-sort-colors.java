@@ -9,7 +9,7 @@ class Solution {
             else if(n == 1)
             one++; // count to find the index of one
             else
-            two++;
+            two++; // count the index of two
         }
         one  = zero + one ;
         two = one + two ;
