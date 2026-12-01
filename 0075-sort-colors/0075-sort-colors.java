@@ -5,7 +5,7 @@ class Solution {
         int zero = 0;
         for(int n : nums){
             if(n == 0)
-            zero++;
+            zero++; // 
             else if(n == 1)
             one++;
             else
