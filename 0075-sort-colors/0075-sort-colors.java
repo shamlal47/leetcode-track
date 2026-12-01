@@ -5,7 +5,7 @@ class Solution {
         int zero = 0;
         for(int n : nums){
             if(n == 0)
-            zero++; // count to find the index 
+            zero++; // count to find the index of 
             else if(n == 1)
             one++;
             else
