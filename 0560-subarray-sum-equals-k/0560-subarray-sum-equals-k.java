@@ -1,7 +1,7 @@
 
 class Solution {
     public int subarraySum(int[] nums, int k) {
-        int count = 0;
+        int count = 0; // count
 
         for (int i = 0; i < nums.length; i++) {
             int sum = 0;
