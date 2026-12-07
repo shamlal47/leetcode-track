@@ -4,7 +4,7 @@ class Solution {
         int r = height.length - 1;
         int maxR = 0;
         int maxL = 0;
-        int water = 0;
+        int water = 0; //
         while(l < r){
             if(height[l] <= height[r]){
                 maxL = Math.max(height[l],maxL);
